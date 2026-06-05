@@ -1,0 +1,127 @@
+.newsletter {
+  position: relative;
+  background: #dff4e5;
+  padding: 140px 24px 112px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.newsletter::before {
+  content: "";
+  position: absolute;
+  top: -52px;
+  right: -58px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: rgba(138, 109, 255, 0.24);
+}
+
+.newsletter::after {
+  content: "";
+  position: absolute;
+  right: 18%;
+  top: 28%;
+  width: 140px;
+  height: 140px;
+  border-radius: 0 100px 100px 0;
+  background: rgba(163, 120, 255, 0.22);
+}
+
+.newsletter-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.newsletter h2 {
+  font-size: clamp(3.8rem, 6vw, 5.5rem);
+  line-height: 1;
+  margin-bottom: 24px;
+}
+
+.newsletter p {
+  color: #545454;
+  margin: 0 auto 36px;
+  max-width: 520px;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.newsletter button {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 20px 48px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 22px 46px rgba(16, 28, 40, 0.16);
+}
+
+@media (max-width: 768px) {
+  .newsletter {
+    padding: 88px 18px 72px;
+  }
+
+  .newsletter::before {
+    width: 180px;
+    height: 180px;
+    top: -46px;
+    right: -38px;
+  }
+
+  .newsletter::after {
+    width: 120px;
+    height: 120px;
+    right: 14%;
+    top: 28%;
+  }
+
+  .newsletter h2 {
+    font-size: clamp(2.75rem, 8vw, 3.75rem);
+  }
+
+  .newsletter p {
+    margin: 0 auto 30px;
+  }
+
+  .newsletter button {
+    width: min(100%, 260px);
+  }
+}
+
+@media (max-width: 480px) {
+  .newsletter {
+    padding: 76px 16px 60px;
+  }
+
+  .newsletter::before {
+    width: 150px;
+    height: 150px;
+    right: -32px;
+    top: -36px;
+  }
+
+  .newsletter::after {
+    width: 100px;
+    height: 100px;
+    right: 10%;
+    top: 22%;
+  }
+
+  .newsletter h2 {
+    font-size: clamp(2.4rem, 8vw, 3.2rem);
+  }
+
+  .newsletter p {
+    font-size: 0.98rem;
+    margin-bottom: 28px;
+  }
+
+  .newsletter button {
+    width: 100%;
+    max-width: 100%;
+  }
+}

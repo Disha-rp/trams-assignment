@@ -1,0 +1,278 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  padding: 120px clamp(24px, 4vw, 88px) 90px;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  right: 12%;
+  top: 10%;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: rgba(255, 156, 150, 0.18);
+  filter: blur(20px);
+  z-index: 0;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  left: 10%;
+  bottom: 12%;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(217, 244, 226, 0.88);
+  z-index: 0;
+}
+
+.hero-curve {
+  position: absolute;
+  right: 8%;
+  top: 34%;
+  width: 360px;
+  height: 120px;
+  background-image: url("data:image/svg+xml,%3Csvg width='360' height='120' viewBox='0 0 360 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 90 C72 18 156 26 228 76 S320 120 360 80' fill='none' stroke='%23ff7a6f' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1080px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(4.2rem, 7vw, 5.4rem);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+  max-width: 920px;
+  margin: 0 auto 32px;
+}
+
+.hero p {
+  max-width: 680px;
+  margin: 32px auto 0;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.95;
+}
+
+.highlight-yellow {
+  position: relative;
+  font-weight: 600;
+}
+
+.highlight-yellow::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.18em;
+  height: 0.38em;
+  background: #ffe78d;
+  border-radius: 999px;
+  z-index: -1;
+}
+
+.highlight-green {
+  display: inline-flex;
+  align-items: center;
+  background: #dcf3dd;
+  color: #111;
+  padding: 0.18em 1rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.team-images {
+  position: relative;
+  width: min(100%, 620px);
+  height: 132px;
+  margin: 78px auto 0;
+}
+
+.team-images::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  width: 240px;
+  height: 240px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: rgba(223, 239, 224, 0.9);
+  z-index: -1;
+}
+
+.team-images::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  width: 320px;
+  height: 160px;
+  transform: translateX(-50%);
+  background: radial-gradient(circle at 50% 30%, rgba(255, 132, 160, 0.14) 0%, transparent 56%);
+  filter: blur(2px);
+  z-index: -1;
+}
+
+.team-images .avatar {
+  position: absolute;
+  width: 108px;
+  height: 108px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 6px solid #fff;
+  box-shadow: 0 22px 60px rgba(16, 24, 32, 0.13);
+}
+
+.avatar-1 { left: 0; top: 32px; }
+.avatar-2 { left: 10%; top: 4px; }
+.avatar-3 { left: 22%; top: 30px; }
+.avatar-4 { left: 36%; top: 2px; }
+.avatar-5 { left: 52%; top: 28px; }
+.avatar-6 { left: 68%; top: 8px; }
+.avatar-7 { left: 84%; top: 30px; }
+
+@media (max-width: 900px) {
+  .hero {
+    padding: 96px 24px 76px;
+  }
+
+  .hero::after {
+    right: 6%;
+    width: 180px;
+    height: 180px;
+  }
+
+  .hero::before {
+    left: 6%;
+    width: 180px;
+    height: 180px;
+    bottom: 10%;
+  }
+
+  .hero-curve {
+    width: 300px;
+    right: 4%;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.6rem, 8vw, 4.8rem);
+    max-width: 100%;
+  }
+
+  .hero p {
+    margin-top: 28px;
+  }
+
+  .team-images {
+    width: min(100%, 520px);
+    height: 122px;
+    margin-top: 58px;
+  }
+}
+
+@media (max-width: 580px) {
+  .hero {
+    padding: 84px 18px 64px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.6rem, 8vw, 3.8rem);
+    line-height: 1.05;
+    margin-bottom: 24px;
+  }
+
+  .hero p {
+    font-size: 0.98rem;
+    max-width: 100%;
+    margin: 24px auto 0;
+  }
+
+  .hero-curve {
+    width: 240px;
+    top: 40%;
+    right: 5%;
+  }
+
+  .team-images {
+    width: min(100%, 440px);
+    height: 110px;
+    margin-top: 42px;
+  }
+
+  .team-images .avatar {
+    width: 60px;
+    height: 60px;
+    border-width: 4px;
+  }
+
+  .avatar-1 { left: 0; top: 34px; }
+  .avatar-2 { left: 8%; top: 6px; }
+  .avatar-3 { left: 18%; top: 32px; }
+  .avatar-4 { left: 30%; top: 4px; }
+  .avatar-5 { left: 46%; top: 30px; }
+  .avatar-6 { left: 62%; top: 10px; }
+  .avatar-7 { left: 78%; top: 32px; }
+}
+
+@media (max-width: 420px) {
+  .hero {
+    padding: 72px 14px 56px;
+  }
+
+  .hero::after {
+    right: 4%;
+    top: 6%;
+    width: 150px;
+    height: 150px;
+  }
+
+  .hero::before {
+    left: 6%;
+    width: 150px;
+    height: 150px;
+    bottom: 10%;
+  }
+
+  .hero-curve {
+    width: 200px;
+    top: 44%;
+  }
+
+  .hero p {
+    padding: 0 6px;
+  }
+
+  .team-images {
+    width: min(100%, 360px);
+    height: 98px;
+    margin-top: 34px;
+  }
+
+  .team-images .avatar {
+    width: 52px;
+    height: 52px;
+  }
+
+  .avatar-1 { left: 0; top: 30px; }
+  .avatar-2 { left: 8%; top: 8px; }
+  .avatar-3 { left: 16%; top: 30px; }
+  .avatar-4 { left: 28%; top: 6px; }
+  .avatar-5 { left: 42%; top: 30px; }
+  .avatar-6 { left: 56%; top: 12px; }
+  .avatar-7 { left: 70%; top: 34px; }
+}
